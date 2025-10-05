@@ -1,0 +1,58 @@
+{
+    "campers": [
+        {
+            "id": 1234,
+            "nombres": "jjjj",
+            "apellidos": "sdfghj",
+            "direccion": "4tghm",
+            "telefonos": {
+                "celular": "4467",
+                "fijo": "555"
+            },
+            "estado": "aprobado",
+            "riesgo": "bajo"
+        },
+        {
+            "id": 1111111,
+            "nombres": "juan",
+            "apellidos": "rincon",
+            "direccion": "525252525",
+            "telefonos": {
+                "celular": "525252552",
+                "fijo": "42424242"
+            },
+            "estado": "inscrito",
+            "riesgo": "bajo"
+        }
+    ],
+    "trainers": [
+        {
+            "id": "122",
+            "nombre": "carlos",
+            "especialidad": "sforwww"
+        }
+    ],
+    "rutas": [
+        {
+            "nombre": "phytom",
+            "modulos": [
+                "fundamentos de programacion",
+                "programacion formal",
+                "programacion web",
+                "bases de datos",
+                "bakend"
+            ]
+        },
+        {
+            "nombre": "java",
+            "modulos": [
+                "fundamentos de programacion",
+                "programacion formal",
+                "programacion web",
+                "bases de datos",
+                "bakend"
+            ]
+        }
+    ],
+    "matriculas": []
+}
